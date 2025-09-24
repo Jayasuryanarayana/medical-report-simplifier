@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pytesseract
+Pillow
+python-Levenshtein
+fuzzywuzzy
+pyspellchecker
+python-multipart
