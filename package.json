@@ -1,0 +1,34 @@
+{
+  "name": "ai-medical-report-simplifier",
+  "version": "1.0.0",
+  "description": "An AI-powered service that processes medical reports and produces patient-friendly explanations.",
+  "main": "src/app.ts",
+  "scripts": {
+    "start": "ts-node src/app.ts",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "body-parser": "^1.19.0",
+    "multer": "^1.4.2",
+    "axios": "^0.21.1",
+    "ocr-space-api": "^1.0.0",
+    "some-ai-library": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.0.0",
+    "ts-node": "^9.0.0",
+    "jest": "^26.0.0",
+    "@types/jest": "^26.0.0",
+    "@types/express": "^4.17.0"
+  },
+  "keywords": [
+    "AI",
+    "medical",
+    "report",
+    "simplification"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
